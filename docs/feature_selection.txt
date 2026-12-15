@@ -1,0 +1,60 @@
+
+3. FEATURE SELECTION TECHNIQUES WITH EXAMPLES
+
+Feature Selection is the process of choosing the most
+important original features from a dataset.
+
+It does not create new features.
+
+A. FILTER METHODS
+
+Filter methods select features using statistical measures
+without repeatedly training a machine learning model.
+
+Examples:
+- Correlation
+- Chi-square test
+- ANOVA F-test
+- Mutual Information
+
+Example:
+SelectKBest selects the two features with the highest
+ANOVA F-test scores from the Iris dataset.
+
+B. WRAPPER METHODS
+
+Wrapper methods evaluate different combinations of
+features using a machine learning model.
+
+Examples:
+- Forward Selection
+- Backward Elimination
+- Recursive Feature Elimination (RFE)
+
+Example:
+RFE uses Logistic Regression to repeatedly remove less
+important features until the required number remains.
+
+C. EMBEDDED METHODS
+
+Embedded methods perform feature selection during
+the model training process.
+
+Examples:
+- Lasso Regression
+- Decision Tree Feature Importance
+- Random Forest Feature Importance
+
+Example:
+L1 regularization can reduce some model coefficients
+to zero, removing those features from the model.
+
+ADVANTAGES:
+- Reduces training time.
+- Simplifies the dataset.
+- Improves interpretability.
+- Can reduce overfitting.
+
+DISADVANTAGES:
+- Important information may be lost.
+- Results depend on the selection method.

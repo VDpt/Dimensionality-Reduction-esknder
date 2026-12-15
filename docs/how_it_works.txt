@@ -1,0 +1,32 @@
+
+2. HOW DIMENSIONALITY REDUCTION WORKS
+
+Dimensionality reduction works by identifying important
+information in the original dataset and representing it
+using fewer features.
+
+General steps:
+
+1. Collect the dataset.
+2. Identify the input features.
+3. Clean the dataset.
+4. Normalize or standardize numerical features when needed.
+5. Apply a dimensionality reduction algorithm.
+6. Transform the original dataset into fewer dimensions.
+7. Evaluate and visualize the reduced dataset.
+
+Example:
+
+Suppose a dataset has four features:
+- Sepal Length
+- Sepal Width
+- Petal Length
+- Petal Width
+
+A dimensionality reduction algorithm can transform these
+four features into two new components.
+
+The resulting dataset is easier to visualize and requires
+fewer dimensions.
+
+Different algorithms preserve different properties of data.

@@ -1,0 +1,99 @@
+
+4. FEATURE EXTRACTION ALGORITHMS
+
+Feature Extraction transforms original features into
+a smaller set of new features.
+
+A. PRINCIPAL COMPONENT ANALYSIS (PCA)
+
+What is PCA?
+PCA is an unsupervised linear dimensionality reduction
+algorithm that preserves maximum variance.
+
+How it works:
+1. Standardizes the dataset.
+2. Calculates the covariance structure.
+3. Finds principal directions.
+4. Selects components with high variance.
+5. Transforms the original data.
+
+Python demonstration:
+See src/pca.py.
+
+B. LINEAR DISCRIMINANT ANALYSIS (LDA)
+
+What is LDA?
+LDA is a supervised dimensionality reduction algorithm
+that maximizes separation between different classes.
+
+How it works:
+1. Uses input features and class labels.
+2. Calculates within-class variation.
+3. Calculates between-class variation.
+4. Finds directions that separate classes.
+5. Projects the dataset into fewer dimensions.
+
+Python demonstration:
+See src/lda.py.
+
+C. t-SNE
+
+What is t-SNE?
+t-SNE is a nonlinear dimensionality reduction technique
+mainly used for visualizing high-dimensional datasets.
+
+How it works:
+1. Calculates similarities between nearby points.
+2. Converts similarities into probabilities.
+3. Creates a lower-dimensional representation.
+4. Attempts to preserve local similarities.
+
+Python demonstration:
+See src/tsne.py.
+
+D. UMAP
+
+What is UMAP?
+UMAP stands for Uniform Manifold Approximation and
+Projection. It is a nonlinear dimensionality reduction
+algorithm.
+
+How it works:
+1. Identifies neighboring data points.
+2. Builds a neighborhood graph.
+3. Creates a lower-dimensional representation.
+4. Optimizes the representation to preserve much of
+   the local structure and some global structure.
+
+Python demonstration:
+See src/umap_reduction.py.
+
+E. AUTOENCODER
+
+What is an Autoencoder?
+An Autoencoder is a neural network that learns a
+compressed representation of input data.
+
+How it works:
+1. The encoder receives the original features.
+2. The encoder compresses the data.
+3. The decoder reconstructs the original data.
+4. The network minimizes reconstruction error.
+
+Python demonstration:
+See src/autoencoder.py.
+
+F. INDEPENDENT COMPONENT ANALYSIS (ICA)
+
+What is ICA?
+ICA is a statistical technique that separates data into
+statistically independent components.
+
+How it works:
+1. Receives the observed data.
+2. Estimates independent underlying components.
+3. Finds an unmixing transformation.
+4. Produces independent representations.
+
+Python demonstration:
+See src/ica.py.

@@ -1,0 +1,29 @@
+
+DIMENSIONALITY REDUCTION
+
+Student Name: Esknder Mulugeta
+Student ID: 0720/16
+Course: Machine Learning
+Assignment: Dimensionality Reduction
+
+1. WHAT IS DIMENSIONALITY REDUCTION?
+
+Dimensionality Reduction is a machine learning technique
+used to reduce the number of features in a dataset while
+preserving important information.
+
+A dataset containing many features is called high-dimensional
+data. Dimensionality reduction transforms this data into a
+smaller number of features.
+
+Main purposes:
+- Reduce computational complexity.
+- Remove unnecessary information.
+- Reduce noise.
+- Improve data visualization.
+- Reduce overfitting in some situations.
+- Make machine learning models easier to understand.
+
+There are two main approaches:
+1. Feature Selection.
+2. Feature Extraction.

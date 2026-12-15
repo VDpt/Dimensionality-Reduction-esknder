@@ -1,0 +1,22 @@
+
+5. CONCLUSION
+
+Dimensionality Reduction is an important machine learning
+technique used to simplify high-dimensional datasets.
+
+This assignment demonstrates Feature Selection and six
+Feature Extraction algorithms.
+
+PCA preserves maximum variance.
+LDA maximizes class separation.
+t-SNE preserves local similarities.
+UMAP preserves local structure and some global structure.
+Autoencoder learns compressed representations.
+ICA identifies statistically independent components.
+
+Feature selection and feature extraction help reduce
+dataset complexity and make data analysis easier.
+
+Each algorithm has different advantages and limitations.
+The best algorithm depends on the dataset and the purpose
+of the analysis.
